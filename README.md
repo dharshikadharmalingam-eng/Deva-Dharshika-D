@@ -1,55 +1,69 @@
-# Deva-Dharshika-D
-Driven by curiosity, inspired by innovation, and passionate about turning ideas into impact. Computer Science undergraduate exploring software engineering, full-stack development, and AI/ML. Building, learning, and pushing boundaries through code. Always curious, endlessly evolving. ✨
 # Deva Dharshika D
 
-\<h3 align="center">Computer Science Engineer | Software Developer | AI/ML Enthusiast\</h3>
+### Software Developer | Full Stack Enthusiast | AI/ML Explorer
 
-\<p align="center">   \<a href="[https://github.com/dharshikadharmalingam-eng](https://github.com/dharshikadharmalingam-eng)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/deva-dharshika-dharmalingam-b14992381/](https://www.linkedin.com/in/deva-dharshika-dharmalingam-b14992381/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://leetcode.com/u/Deva_Dharshika06/](https://leetcode.com/u/Deva_Dharshika06/)">     \<img src="[https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/dharshikadharmalingam-eng)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deva-dharshika-dharmalingam-b14992381/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/Deva_Dharshika06/)
+
+*Driven by curiosity, inspired by innovation, and passionate about turning ideas into impact.*
+
+Building, learning, and pushing boundaries through code. Always curious, endlessly evolving.
 
 ---
 
-## 👩‍💻 About Me
+## 👩🏻‍💻 About Me
 
-Hello! I'm **Deva Dharshika D**, a Computer Science and Engineering student at Chennai Institute of Technology, passionate about software engineering, full-stack development and artificial intelligence.
+I'm **Deva Dharshika D**, a Computer Science and Engineering student at **Chennai Institute of Technology**, interested in software engineering, full-stack development, and artificial intelligence.
 
-I enjoy building practical applications, exploring emerging technologies and solving problems through code.
+I enjoy transforming ideas into practical applications, exploring emerging technologies, and strengthening my problem-solving abilities through continuous development.
 
 - 🎓 B.E. Computer Science and Engineering
 - 🏛️ Chennai Institute of Technology
 - 📊 CGPA: 9.02
-- 💻 Interested in Full Stack & Software Development
-- 🤖 Exploring AI/ML and intelligent applications
-- 🌱 Always learning, building and improving.
+- 💻 Focus: Software Engineering & Full Stack Development
+- 🤖 Exploring: AI, Machine Learning & Computer Vision
+- 🌱 Growing through projects, coding challenges and collaborative development
 
-**My philosophy:** Learn continuously. Build meaningfully. Innovate fearlessly.
+> Learn continuously. Build meaningfully. Innovate fearlessly.
 
 ---
 
-## ⚡ Technical Arsenal
+## ⚡ Technical Skills
 
-### Languages
+**Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,python,java,js,ts](https://skillicons.dev/icons?i=c,cpp,python,java,js,ts)" />
-\</p>
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-### Web Development
+**Frontend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,django,fastapi](https://skillicons.dev/icons?i=html,css,react,django,fastapi)" />
-\</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
-### Databases & Tools
+**Backend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,sqlite,git,github,vscode](https://skillicons.dev/icons?i=mongodb,sqlite,git,github,vscode)" />
-\</p>
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-### Areas of Interest
+**Databases & Developer Tools**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+**Areas of Interest**
 
 - Artificial Intelligence & Machine Learning
 - Full Stack Application Development
-- Computer Vision
+- Computer Vision & Image Processing
 - Backend Engineering
 - Data Structures & Algorithms
 - Problem Solving
@@ -58,20 +72,47 @@ I enjoy building practical applications, exploring emerging technologies and sol
 
 ## 🚀 Featured Projects
 
-| Project        | Description                                                          | Domain          |
-| -------------- | -------------------------------------------------------------------- | --------------- |
-| KiranaVoice AI | Voice-based intelligent assistance concept for small retailers       | GenAI           |
-| SAFE-SYNC      | Software prototype exploring intelligent road safety solutions       | AI / Safety     |
-| RetiNova       | Image preprocessing using CLAHE                                      | Computer Vision |
-| FakeMed        | Logistic Regression-based medical information classification project | ML              |
-| SakhiSetu      | Flutter application with backend, API and database integration       | Full Stack      |
-| CivicFlow AI   | Rule-based citizen complaint management system                       | Java            |
+### 01. KiranaVoice AI
 
-Explore my repositories: [GitHub Projects](https://github.com/dharshikadharmalingam-eng?tab=repositories)
+**Generative AI · Full Stack Development**
+
+An AI-powered voice assistant concept designed to help small kirana store owners interact with digital tools through natural language.
+
+### 02. SAFE-SYNC
+
+**AI · Road Safety**
+
+A software prototype exploring intelligent incident awareness, risk identification and coordinated road-safety responses.
+
+### 03. RetiNova
+
+**Computer Vision · Image Processing**
+
+An image preprocessing project using CLAHE (Contrast Limited Adaptive Histogram Equalization) to improve image contrast and support image analysis.
+
+### 04. FakeMed
+
+**Machine Learning · Logistic Regression**
+
+A machine-learning project exploring the identification of potentially misleading medical information using Logistic Regression.
+
+### 05. SakhiSetu
+
+**Flutter · Backend Development**
+
+A mobile application involving backend development, API integration and database functionality.
+
+### 06. CivicFlow AI
+
+**Java · Smart Governance**
+
+A rule-based citizen complaint prioritization and government file-tracking application developed using Core Java, OOP, Collections, CRUD operations and file handling.
+
+[![Explore My Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dharshikadharmalingam-eng?tab=repositories)
 
 ---
 
-## 🏆 Certifications & Learning
+## 🏆 Certifications & Professional Learning
 
 - MongoDB Certification
 - Oracle Java Certification
@@ -81,54 +122,36 @@ Explore my repositories: [GitHub Projects](https://github.com/dharshikadharmalin
 
 ---
 
-## 💻 Coding Journey
+## 💻 Coding & Development Journey
 
-I consistently work on strengthening my programming fundamentals and problem-solving skills.
+I believe consistent practice and curiosity are essential to becoming a better engineer.
 
-\<p align="center">
-&#x20; \<a href="[https://leetcode.com/u/Deva_Dharshika06/](https://leetcode.com/u/Deva_Dharshika06/)">
-&#x20;   \<img src="[https://leetcard.jacoblin.cool/Deva_Dharshika06?theme=light&font=Inter&ext=heatmap](https://leetcard.jacoblin.cool/Deva_Dharshika06?theme=light\&font=Inter\&ext=heatmap)" alt="LeetCode profile statistics" />
-&#x20; \</a>
-\</p>
+**LeetCode**
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/dharshikadharmalingam-eng](https://github.com/dharshikadharmalingam-eng)">
-&#x20;   \<img src="[https://github-readme-stats.vercel.app/api?username=dharshikadharmalingam-eng&show_icons=true&theme=default&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=dharshikadharmalingam-eng\&show_icons=true\&theme=default\&hide_border=true\&rank_icon=github)" height="165" alt="GitHub statistics" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/dharshikadharmalingam-eng](https://github.com/dharshikadharmalingam-eng)">
-&#x20;   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=dharshikadharmalingam-eng&layout=compact&theme=default&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=dharshikadharmalingam-eng\&layout=compact\&theme=default\&hide_border=true)" height="165" alt="Most used languages" />
-&#x20; \</a>
-\</p>
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Deva_Dharshika06?theme=light&font=Inter&ext=heatmap)](https://leetcode.com/u/Deva_Dharshika06/)
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=dharshikadharmalingam-eng&theme=default&hide_border=true](https://streak-stats.demolab.com?user=dharshikadharmalingam-eng\&theme=default\&hide_border=true)" alt="GitHub contribution streak" />
-\</p>
+**GitHub Development Statistics**
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dharshikadharmalingam-eng&show_icons=true&theme=default&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dharshikadharmalingam-eng&layout=compact&theme=default&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=dharshikadharmalingam-eng&theme=default&hide_border=true)
 
 ---
 
-## 🌐 Let's Connect
+## 🌐 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/deva-dharshika-dharmalingam-b14992381/](https://www.linkedin.com/in/deva-dharshika-dharmalingam-b14992381/)">
-&#x20;   LinkedIn
-&#x20; \</a> •
-&#x20; \<a href="[https://github.com/dharshikadharmalingam-eng](https://github.com/dharshikadharmalingam-eng)">
-&#x20;   GitHub
-&#x20; \</a> •
-&#x20; \<a href="[https://leetcode.com/u/Deva_Dharshika06/](https://leetcode.com/u/Deva_Dharshika06/)">
-&#x20;   LeetCode
-&#x20; \</a> •
-&#x20; \<a href="mailto\:ddevadharshika.cse2025\@citchennai.net">
-&#x20;   Email
-&#x20; \</a>
-\</p>
+I'm always open to learning opportunities, meaningful collaborations, innovative projects and connecting with fellow technology enthusiasts.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deva-dharshika-dharmalingam-b14992381/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dharshikadharmalingam-eng)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Explore-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Deva_Dharshika06/)
+
+📧 **Email:** [ddevadharshika.cse2025@citchennai.net](mailto:ddevadharshika.cse2025@citchennai.net)
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Turning curiosity into code and ideas into impact."\</i>
-\</p>
+*Turning curiosity into code and ideas into impact.*
 
-\<p align="center">
-&#x20; Thank you for visiting my profile! ✨
-\</p>
+**Thanks for visiting my profile. Keep building, keep exploring! ✨**
