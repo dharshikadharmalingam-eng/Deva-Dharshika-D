@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="assets/Deva_Dharshika_GitHub_Banner.jpg"
+       width="100%"
+       alt="Deva Dharshika Developer Banner">
+</p>
 # Deva Dharshika D
 
 ### Software Developer | Full Stack Enthusiast | AI/ML Explorer
